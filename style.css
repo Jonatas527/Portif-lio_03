@@ -591,3 +591,11 @@ footer p {
   }
 
 }
+/* links dos cards e contato lado a lado */
+.links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.contact .links { justify-content: center; }
+.card .links a, .contact .links a { display: inline-block; width: auto; }
+
+/* habilidades */
+ul.skills { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 18px 0 0; }
+ul.skills li { padding: 8px 16px; border-radius: 999px; border: 1px solid rgba(0,188,212,.45); background: rgba(0,188,212,.10); color: #e8f6f9; font-size: .95rem; }
